@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://catintroduce.github.io/astral-party-mod-menu/sitemap.xml

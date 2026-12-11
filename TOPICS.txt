@@ -1,0 +1,15 @@
+astral-party
+astral-party-windows
+astral-party-offline
+astral-party-tool
+astral-party-save-editor
+astral-party-config-editor
+astral-party-profile-manager
+astral-party-mod-menu
+astral-party-mod-menu-windows
+astral-party-saved-profiles
+astral-party-quick-restore
+astral-party-comparison-view
+astral-party-backup-list
+astral-party-search-filter
+astral-party-export-list
